@@ -18,6 +18,9 @@ int main() {
         if(val > largest) largest = val;
         max_ptr = (p+i);
     }
+    // here we first found the largest elememt.
+    //then we used anotjer ptr to point towards the largest element and then 
+    //finally set the value of that ptr to be 0 ensuring the largest element is gone!!!
     printf(" largest number is %d \n", largest);
     *max_ptr = 0;
     for (int i = 0; i < 3; i++){
